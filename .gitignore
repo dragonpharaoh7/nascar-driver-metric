@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/raw/
+data/cache/
+*.parquet
+.env
+.DS_Store
